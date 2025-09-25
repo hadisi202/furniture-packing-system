@@ -1,0 +1,31 @@
+{
+  "voice": {
+    "enabled": true,
+    "volume": 1.0,
+    "rate": 176
+  },
+  "ui": {
+    "auto_focus": true,
+    "auto_clear": false,
+    "confirm_delete": true
+  },
+  "scan": {
+    "continuous_scan": true,
+    "beep_on_scan": true,
+    "duplicate_warning": true,
+    "scan_delay": 500,
+    "qr_size": 200
+  },
+  "validation": {
+    "package_length": 13,
+    "package_type": "数字",
+    "custom_regex": "",
+    "package_prefix": "",
+    "package_suffix": ""
+  },
+  "data": {
+    "auto_save": 5,
+    "auto_backup": true,
+    "backup_path": "C:/Users/Administrator/Desktop"
+  }
+}

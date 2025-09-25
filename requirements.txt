@@ -1,0 +1,26 @@
+# 板式家具打包管理系统依赖库
+
+# 二维码处理库
+pyzbar>=0.1.9
+qrcode>=7.4.2
+Pillow>=10.0.0
+
+# 语音功能库
+pyttsx3>=2.90
+
+# Excel处理库
+openpyxl>=3.1.0
+xlsxwriter>=3.1.0
+
+# PDF处理库
+reportlab>=4.0.4
+
+# 图像处理库
+numpy>=1.24.0
+opencv-python>=4.8.0
+
+# GUI相关库（通常系统自带，但列出以确保兼容性）
+# tkinter - 通常Python自带
+
+# 系统工具库（Python标准库，无需安装）
+# sqlite3, os, sys, json, datetime, threading, time, pathlib, re, io, base64, subprocess, queue, traceback
